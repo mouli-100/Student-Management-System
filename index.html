@@ -1,18 +1,29 @@
 <!DOCTYPE html>
-<html lang="eng">
-    <a href="www.google.com">Welcome User</a>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <title>Student Login</title>
+</head>
+<body>
+    <a href="https://google.com">Welcome User</a>
     <br>
     <h1>Student Login</h1>
-    <em>Hey enter your details to sign in to your account</em>
+    <em>Hey, enter your details to sign in to your account</em>
+    <br><br>
+
+    <form action="login.php" method="POST">
+        <label>Email</label><br>
+        <input type="email" name="email" placeholder="enter email" required><br><br>
+
+        <label>Password</label> 
+        <a href="forgot.html">Forgot Password?</a><br>
+        <input type="password" name="password" placeholder="enter password" required><br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
     <br>
-    <br>
-</head>
-<body><br>
-<label>Email</label><br>
-<input type:"text" placeholder="enter email"><br>
-<label>Password            </label><a><button>Forgot Password?</button></a><br>
-<input type:"password" placeholder="enter password"><br><br>
-<button>Login</button><space>don't have an account?</space><a><button>Sign Up</button></a><br><br>
+    <span>Don't have an account?</span> 
+    <a href="signup.html"><button type="button">Sign Up</button></a>
 </body>
 </html>
